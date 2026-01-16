@@ -1,2 +1,1 @@
-# ScreenSpot-Pro-Performance-Dev
-Performance tracking for models on ScreenSpot-Pro GUI grounding benchmark
+- model name on the leaderboard, performance on the leaderboard (xx.x%, only one decimal place), GitHub link of the model
